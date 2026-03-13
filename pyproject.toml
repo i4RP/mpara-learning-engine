@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpara-learning-engine"
+version = "0.1.0"
+description = "Tap pattern learning engine for grid-based prediction games"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["pattern-learning", "game-ai", "tap-prediction", "grid-game"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/i4RP/mpara-learning-engine"
+Repository = "https://github.com/i4RP/mpara-learning-engine"
+Issues = "https://github.com/i4RP/mpara-learning-engine/issues"
+
+[tool.setuptools.packages.find]
+include = ["mpara_learning_engine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
